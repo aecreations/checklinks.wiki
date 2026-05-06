@@ -6,6 +6,6 @@ Learn more and install the Thunderbird extension from the [AE Creations website]
 
 ## News
 
-### Check Links 1.0.1 Now Available
+### Check Links 1.0.2 Now Available
 
 Compatible with Thunderbird 128 and newer. More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/checklinks+release) or the [AE Creations website](https://aecreations.io/checklinks/index.php).
